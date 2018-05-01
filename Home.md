@@ -46,8 +46,8 @@ Results
       politics       0.97      0.94      0.96       115
          sport       0.98      0.89      0.93        72
           tech       0.85      0.99      0.91        76
-      business       0.98      1.00      0.99       102
  entertainment       0.97      0.94      0.96        80
+      business       0.98      1.00      0.99       102
    avg / total       0.96      0.95      0.95       445
 
 ('NaiveBayes Using Pipline', '0.946067415730337')
