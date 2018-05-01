@@ -57,8 +57,8 @@ Results
         sport       0.98      0.86      0.92        72
          tech       0.85      0.99      0.91        76
      business       0.96      1.00      0.98       102
-entertainment       0.96      0.94      0.95        80
-  avg / total       0.95      0.95      0.95       445
+    entertain       0.96      0.94      0.95        80
+    avg/total       0.95      0.95      0.95       445
 
 ('SGDClassifier', '0.9640449438202248')
 
@@ -67,8 +67,8 @@ entertainment       0.96      0.94      0.95        80
         sport       0.94      0.94      0.94        72
          tech       0.91      0.97      0.94        76
      business       0.99      1.00      1.00       102
-entertainment       0.97      0.97      0.97        80
-  avg / total       0.96      0.96      0.96       445
+    entertain       0.97      0.97      0.97        80
+    avg/total       0.96      0.96      0.96       445
 
 Discussion
 =============
