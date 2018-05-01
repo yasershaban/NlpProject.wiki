@@ -41,8 +41,8 @@ SGD is sensitive to feature scaling.
 Results
 ========
 ('NaiveBayes', '0.952808988764045')
-               precision    recall  f1-score   support
 
+               precision    recall  f1-score   support
      politics       0.97      0.94      0.96       115
         sport       0.98      0.89      0.93        72
          tech       0.85      0.99      0.91        76
@@ -52,8 +52,8 @@ entertainment       0.97      0.94      0.96        80
   avg / total       0.96      0.95      0.95       445
 
 ('NaiveBayes Using Pipline', '0.946067415730337')
-               precision    recall  f1-score   support
 
+               precision    recall  f1-score   support
      politics       0.97      0.93      0.95       115
         sport       0.98      0.86      0.92        72
          tech       0.85      0.99      0.91        76
@@ -62,11 +62,9 @@ entertainment       0.96      0.94      0.95        80
 
   avg / total       0.95      0.95      0.95       445
 
-/usr/local/lib/python2.7/dist-packages/sklearn/linear_model/stochastic_gradient.py:117: DeprecationWarning: n_iter parameter is deprecated in 0.19 and will be removed in 0.21. Use max_iter and tol instead.
-  DeprecationWarning)
 ('SGDClassifier', '0.9640449438202248')
-               precision    recall  f1-score   support
 
+               precision    recall  f1-score   support
      politics       0.98      0.93      0.96       115
         sport       0.94      0.94      0.94        72
          tech       0.91      0.97      0.94        76
